@@ -167,7 +167,7 @@ function card(p){
     '<ul class="ft">'+p.ft.map(function(f){return '<li>'+f+'</li>'}).join("")+'</ul>'+
     '<button class="more" data-act="det" data-id="'+p.id+'">Lihat butiran</button>'+
     (p.trials||(p.trial?[{u:p.trial,l:'Cuba percuma 3 hari'}]:[])).map(function(t){return t.k?'<button class="btn yel" data-act="trial" data-id="'+t.k+'">'+t.l+'</button>':'<a class="btn yel" target="_blank" rel="noopener" href="'+t.u+'">'+t.l+'</a>'}).join('')+'<div class="acts"><button class="btn pri" data-act="buy" data-id="'+p.id+'">Beli Sekarang</button>'+
-    '<a class="btn" target="_blank" rel="noopener" href="'+wa("Salam, saya nak tanya tentang "+p.name+".")+'">Tanya dulu</a></div>'+(p.shop?'<a class="btn" target="_blank" rel="noopener" href="'+p.shop+'">Lihat produk lain di kedai kami</a>':'')+'</article>';
+    '<a class="btn" target="_blank" rel="noopener" href="'+wa("Salam, saya nak tanya tentang "+p.name+".")+'">Tanya dulu</a></div>'+(p.shop?'<a class="btn" target="_blank" rel="noopener" href="'+p.shop+'">Lihat produk little step journey yang lain</a>':'')+'</article>';
 }
 $("#feat").innerHTML = P.filter(function(p){return p.feat}).map(card).join("");
 $("#others").innerHTML = P.filter(function(p){return !p.feat}).map(card).join("");
